@@ -1,0 +1,33 @@
+# Core ML & Retrieval
+# Install PyTorch matching your CUDA version first, e.g.:
+#   pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cu128
+# Install FAISS via conda (`conda install -c pytorch -c nvidia faiss-gpu=1.11.0`) or `faiss-cpu`.
+torch>=2.7.0
+transformers==4.53.2
+accelerate>=0.26.0
+datasets==3.6.0
+peft==0.16.0
+huggingface_hub==0.32.3
+safetensors==0.5.3
+einops
+sentencepiece
+numpy==2.3.1
+pandas==2.3.1
+PyYAML==6.0.2
+regex==2024.11.6
+tqdm==4.67.1
+msgspec==0.19.0
+simple_parsing==0.1.7
+wandb
+
+# Evaluation & RAG (vendored FlashRAG + vLLM)
+pyserini==0.44.0
+vllm==0.9.1
+xformers==0.0.30
+langid
+tiktoken
+openai==1.97.0
+
+# Data Augmentation
+sutime==1.0.1
+json-repair
